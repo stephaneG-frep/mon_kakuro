@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kakuro Chaleureux</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>Kakuro Chaleureux</h1>
+    <p>Un jeu de logique, à plusieurs niveaux, pour vos neuronnes.</p>
+    <nav>
+      <button class="tab-btn active" data-tab="jouer">Jouer</button>
+      <button class="tab-btn" data-tab="comment-jouer">Comment jouer</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="jouer" class="tab-content" aria-live="polite">
+      <div class="controls">
+        <label>Niveau
+          <select id="level-select"></select>
+        </label>
+        <label>Plateau
+          <select id="board-select"></select>
+        </label>
+        <button id="new-game">Charger</button>
+      </div>
+
+      <div id="board-container" class="board-container"></div>
+
+      <div class="actions">
+        <button id="check-solution">Vérifier</button>
+        <button id="reset-board">Recommencer</button>
+        <span id="status"></span>
+      </div>
+    </section>
+
+    <section id="comment-jouer" class="tab-content" hidden>
+      <article class="guide">
+        <h2>Comment jouer au Kakuro</h2>
+        <p>Le Kakuro est un mélange de sudoku et de mots croisés. Vous devez remplir chaque case blanche avec un chiffre de 1 à 9.</p>
+        <ul>
+          <li>Chaque groupe horizontal et vertical doit être unique (pas de répétition de chiffre).</li>
+          <li>Les indices dans les cases foncées indiquent la somme des chiffres dans la direction.</li>
+          <li>Par exemple, "16\" signifie que la somme des chiffres horizontaux de ce bloc vaut 16.</li>
+        </ul>
+        <p>Bonne chance ! Commencez dans l’onglet <strong>Jouer</strong> et choisissez un niveau.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Bon jeu et bonne chance. <span>Un jeu de réflexion alors attention a la tète.</span></p>
+    <p class="footer-credit">Création nabucodeoneother & Claude — copyright © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
